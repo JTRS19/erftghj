@@ -1,0 +1,5 @@
+age = int(input())
+if 5<= age <= 18:
+    print("vaild age")
+else:
+    print("invalid age")
